@@ -36,6 +36,8 @@ Today's computing experience is fragmented across:
 | Future-proof     | RISC-V architecture ensures longevity |
 | Regulatory-ready | Built-in GDPR/cybersecurity compliance |
 
+## Whitepaper
+
 [→ Download Whitepaper (PDF english)](https://www.open-nexus-os.io/assets/files/whitepaper_en-bff3b0f8a2a5ae6bcc0078b8604bd276.pdf)
 
 [→ Download Whitepaper (PDF deutsch)](https://www.open-nexus-os.io/assets/files/whitepaper_de-10d2b10c5ef19c9859d307d9c1b6fff6.pdf)

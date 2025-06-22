@@ -136,4 +136,4 @@ Nexus isn’t just an OS—it’s a **movement** toward **open, user-centric com
 ---  
 
 ### **🔗 Links**  
-- [GitHub](link) | [Roadmap](link) | [Contributing Guide](link)  
+- [GitHub](link) | [Roadmap](https://github.com/open-nexus-OS/open-nexus/wiki/Design-Doc#-roadmap) | [Contributing Guide](link)  

@@ -35,7 +35,7 @@ We are currently working on:
 We are looking for contributors! Whether you're a systems programmer, UI/UX designer, documentation writer, or curious learner – we’d love to work with you.
 
 → [Check out our Contributing Guide](./CONTRIBUTING.md)  
-→ [Join the discussion](https://github.com/open-nexus-os/open-nexus-os/discussions)
+→ [Join the discussion](https://github.com/orgs/open-nexus-OS/discussions)
 
 ---
 

@@ -7,7 +7,7 @@ This roadmap outlines the current development plan and long-term vision of Open 
 ## 📌 Current Phase: Design & Prototyping (Q2–Q3 2025)
 
 - [ ] Define microkernel architecture (based on Redox)
-- [ ] Design initial mobile UI (COSMIC-based fork)
+- [ ] Design initial mobile UI (Orbital-based fork)
 - [ ] Set up development environment (CI/CD, build tooling)
 - [ ] Write documentation for contributors
 - [ ] Attract early community contributors (devs & designers)
